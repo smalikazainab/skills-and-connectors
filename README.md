@@ -1,4 +1,4 @@
-# Skills & Connectors — Lecture 8 Assignment
+# Skills & Connectors (Lecture 8 Assignment)
 
 **Student Name:** Syeda Malika Zainab Kazmi
 **AI Tools Used:** Claude.ai (skill-creator skill, Gmail Connector)
@@ -10,7 +10,7 @@ This repository contains five hands-on projects from the Skills & Connectors cra
 
 ---
 
-## Task 1 — Build Your First Real Skill (Flashcard Maker)
+## Task 1  Build Your First Real Skill (Flashcard Maker)
 
 **What it does:** A Skill that generates study flashcards (Question–Answer format) for any topic name, without needing notes as input.
 
@@ -20,7 +20,7 @@ This repository contains five hands-on projects from the Skills & Connectors cra
 
 ---
 
-## Task 2 — Connect One App, Read-Only (Gmail)
+## Task 2  Connect One App, Read-Only (Gmail)
 
 **What it does:** Connected Gmail with read-only access and retrieved real email data through the connector.
 
@@ -30,7 +30,7 @@ This repository contains five hands-on projects from the Skills & Connectors cra
 
 ---
 
-## Task 3 — Wire Skill + Connector Together
+## Task 3  Wire Skill + Connector Together
 
 **What it does:** Combined the Task 1 Flashcard Skill with the Task 2 Gmail Connector in a single sentence — the Connector fetched live email content and the Skill formatted it into flashcards automatically.
 
@@ -40,7 +40,7 @@ This repository contains five hands-on projects from the Skills & Connectors cra
 
 ---
 
-## Task 4 — Hand Off
+## Task 4 Hand Off
 
 **What it does:** Shared the packaged Flashcard Maker skill file with a friend, who used it independently — with no explanation from me — and got a correctly formatted result.
 
@@ -50,7 +50,7 @@ This repository contains five hands-on projects from the Skills & Connectors cra
 
 ---
 
-## Task 5 — Audit a Skill Before Trusting It
+## Task 5  Audit a Skill Before Trusting It
 
 **What it does:** Installed and audited Anthropic's official `pdf` Skill — explained what it does in plain English, checked for external server contact, credential handling, and unexpected data transmission.
 
