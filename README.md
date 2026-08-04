@@ -54,7 +54,7 @@ This repository contains five hands-on projects from the Skills & Connectors cra
 
 **What it does:** Installed and audited Anthropic's official `pdf` Skill — explained what it does in plain English, checked for external server contact, credential handling, and unexpected data transmission.
 
-**Verdict:** ✅ Safe to enable — no network activity, no credential leakage, no unexpected data handling found.
+**Verdict:**  Safe to enable — no network activity, no credential leakage, no unexpected data handling found.
 
 **Folder:** [`task-5-skill-audit/`](./task-5-skill-audit)
 
