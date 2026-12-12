@@ -69,3 +69,8 @@ This repository contains five hands-on projects from the Skills & Connectors cra
 - **Skills are portable.** My friend used the Flashcard skill on her own, with no explanation from me, and got a correctly formatted result. A good Skill is clear enough for anyone to use.
 - **Always audit before trusting.** I checked Anthropic's official `pdf` Skill for network activity, credential handling and data transmission before enabling it. Reviewing a Skill first is a good safety habit.
 
+  ### Challenges
+  
+- Choosing the right permissions for the Connector (I chose read-only).
+- Writing a skill description clear enough that Claude triggers it at the right time.
+
