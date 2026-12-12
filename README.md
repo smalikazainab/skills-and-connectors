@@ -60,3 +60,12 @@ This repository contains five hands-on projects from the Skills & Connectors cra
 
 ---
 
+## What I Learned
+
+
+- **Skills are reusable instructions.** Once I packaged my Flashcard Maker as a Skill, I could use it again and again with a simple prompt like "make flashcards on [topic]" without rewriting the instructions each time.
+- **Connectors give Claude access to real data.** Connecting Gmail with read-only access let Claude read my actual emails. Read-only access keeps it safe because Claude cannot send or delete anything.
+- **Skill + Connector is powerful together.** The Connector fetched live content from my email and the Skill turned it into flashcards, all from a single sentence.
+- **Skills are portable.** My friend used the Flashcard skill on her own, with no explanation from me, and got a correctly formatted result. A good Skill is clear enough for anyone to use.
+- **Always audit before trusting.** I checked Anthropic's official `pdf` Skill for network activity, credential handling and data transmission before enabling it. Reviewing a Skill first is a good safety habit.
+
